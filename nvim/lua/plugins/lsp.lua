@@ -10,8 +10,9 @@ return {
   },
   config = function()
     require("mason").setup()
+
     require("mason-lspconfig").setup {
-      ensure_installed = { "clangd" },
+      ensure_installed = { "clangd", "jdtls" },
     }
 
     local lspconfig = vim.lsp.config
